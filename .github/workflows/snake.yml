@@ -1,0 +1,42 @@
+name: Contribution snake
+on:
+  schedule:
+    - cron: '23 1 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/snake.yml']
+permissions:
+  contents: write
+concurrency: contribution-snake
+jobs:
+  animate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - name: Draw the contribution calendar
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b
+        with:
+          github_user_name: ajith-h-acharya
+          outputs: |
+            dist/snake.svg?color_snake=#de632e&color_dots=#edf2f6,#a8ead7,#56c5b4,#238b88,#105662
+            dist/snake-dark.svg?palette=github-dark&color_snake=#ffad78&color_dots=#1b2c40,#255460,#298887,#60cbb2,#b4f4d5
+      - name: Publish just the two SVGs
+        run: |
+          set -eu
+          test -s dist/snake.svg && test -s dist/snake-dark.svg
+          mv dist "$RUNNER_TEMP/art"
+          if git ls-remote --exit-code --heads origin snake-art >/dev/null; then
+            git fetch origin snake-art
+            git switch -c snake-art FETCH_HEAD
+          else
+            git switch --orphan snake-art
+          fi
+          cp "$RUNNER_TEMP/art/"*.svg .
+          git add snake.svg snake-dark.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh contribution snake'
+          git push origin HEAD:snake-art
