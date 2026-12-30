@@ -1,4 +1,4 @@
-![Hey, I’m Ajith. Curious by nature. Learning by building.](./coast.svg)
+![Hey, I’m Ajith. Curious by nature. Learning by building.](./seaside.svg)
 
 Glad you’re here 👋 When I started exploring open source, I couldn’t find the **Fork** button. A little later, I built a tool for people wondering what to do *after* they find it.
 

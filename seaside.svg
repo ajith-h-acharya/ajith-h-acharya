@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="288" viewBox="0 0 1200 288">
+<title>Hey, I’m Ajith. Curious by nature. Learning by building.</title>
+<style>
+@keyframes drift{to{transform:translateX(75px)}}
+@keyframes tide{to{transform:translateX(-112px)}}
+@keyframes rise{to{transform:translateY(-10px)}}
+@keyframes fly{to{transform:translate(32px,9px)}}
+@keyframes glow{to{opacity:.22}}
+@keyframes type{0%,15%{stroke-dashoffset:70}60%,88%{stroke-dashoffset:0}100%{stroke-dashoffset:70}}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:no-preference){
+.cloud{animation:drift 17s ease-in-out infinite alternate}
+.sun{animation:rise 9s ease-in-out infinite alternate}
+.birds{animation:fly 6s ease-in-out infinite alternate}
+.star{animation:glow 2.6s ease-in-out infinite alternate}
+.wave{animation:tide 9s linear infinite}
+.cursor{animation:blink 1.5s steps(2,end) infinite}
+.line{stroke-dasharray:70;animation:type 6s ease-in-out infinite}
+}
+</style><defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#101c38"/><stop offset="1" stop-color="#38556b"/></linearGradient>
+<linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffdf99"/><stop offset="1" stop-color="#f37963"/></linearGradient>
+<linearGradient id="fade"><stop offset=".41" stop-color="#14283c"/><stop offset=".64" stop-color="#14283c" stop-opacity="0"/></linearGradient>
+<clipPath id="water"><path d="M648 166H1200V240H648Z"/></clipPath><clipPath id="edge"><rect width="1200" height="288" rx="24"/></clipPath></defs>
+<g clip-path="url(#edge)">
+<rect width="1200" height="288" fill="url(#sky)"/>
+<g class="sun"><circle cx="1040" cy="129" r="113" fill="#ffc78c" opacity=".08"/><circle cx="1040" cy="129" r="93" fill="#ffc78c" opacity=".13"/><circle cx="1040" cy="129" r="78" fill="url(#sun)"/></g>
+<g class="cloud" fill="#fddab2" opacity=".55"><path d="M860 100q14-12 36-8q20-35 52-7q18-4 34 15Z"/><path d="M1060 74q10-10 20-9q18-24 40-3q16-1 33 12Z"/></g>
+<path fill="#356073" d="M620 171Q721 94 866 145T1160 130L1200 109V200H620Z"/>
+<path fill="#1d4356" d="M630 167Q801 82 936 154T1200 125V199H630Z"/>
+<g clip-path="url(#water)"><rect x="640" y="166" width="560" height="74" fill="#236674"/>
+<path fill="#ffcc8e" opacity=".6" d="M986 166h120l-29 6h-65l-13 6h98l-36 7h-43l-24 6h88l-16 6h-43l-18 8h73l-31 8h-22l-12 6h70l-58 9Z"/>
+<path class="wave" style="animation-duration:7s" fill="none" stroke="#89d6c4" stroke-width="3" opacity=".72" d="M615 178q28 -7 56 0t56 0q28 -7 56 0t56 0q28 -7 56 0t56 0q28 -7 56 0t56 0q28 -7 56 0t56 0q28 -7 56 0t56 0q28 -7 56 0t56 0"/><path class="wave" style="animation-duration:9s" fill="none" stroke="#76aba7" stroke-width="3" opacity=".72" d="M615 193q28 -7 56 0t56 0q28 -7 56 0t56 0q28 -7 56 0t56 0q28 -7 56 0t56 0q28 -7 56 0t56 0q28 -7 56 0t56 0q28 -7 56 0t56 0"/><path class="wave" style="animation-duration:11s" fill="none" stroke="#9fe4cc" stroke-width="3" opacity=".72" d="M615 208q28 -7 56 0t56 0q28 -7 56 0t56 0q28 -7 56 0t56 0q28 -7 56 0t56 0q28 -7 56 0t56 0q28 -7 56 0t56 0q28 -7 56 0t56 0"/><path class="wave" style="animation-duration:13s" fill="none" stroke="#80beb9" stroke-width="3" opacity=".72" d="M615 223q28 -7 56 0t56 0q28 -7 56 0t56 0q28 -7 56 0t56 0q28 -7 56 0t56 0q28 -7 56 0t56 0q28 -7 56 0t56 0q28 -7 56 0t56 0"/></g>
+<rect width="1200" height="288" fill="url(#fade)"/>
+<path class="star" style="animation-delay:-0.0s" fill="#ffe9b8" transform-origin="center" d="M599 56l2 6 6 2-6 2-2 6-2-6-6-2 6-2Z"/><path class="star" style="animation-delay:-0.7s" fill="#ffe9b8" transform-origin="center" d="M745 31l2 6 6 2-6 2-2 6-2-6-6-2 6-2Z"/><path class="star" style="animation-delay:-1.4s" fill="#ffe9b8" transform-origin="center" d="M1165 24l2 6 6 2-6 2-2 6-2-6-6-2 6-2Z"/><path class="star" style="animation-delay:-2.0999999999999996s" fill="#ffe9b8" transform-origin="center" d="M653 112l2 6 6 2-6 2-2 6-2-6-6-2 6-2Z"/><path class="star" style="animation-delay:-2.8s" fill="#ffe9b8" transform-origin="center" d="M535 221l2 6 6 2-6 2-2 6-2-6-6-2 6-2Z"/><path class="star" style="animation-delay:-3.5s" fill="#ffe9b8" transform-origin="center" d="M945 21l2 6 6 2-6 2-2 6-2-6-6-2 6-2Z"/><path class="star" style="animation-delay:-4.199999999999999s" fill="#ffe9b8" transform-origin="center" d="M702 72l2 6 6 2-6 2-2 6-2-6-6-2 6-2Z"/><path class="birds" d="M830 62q13-2 22 9q4-12 18-13m9-21q10-1 15 6q4-9 14-10" fill="none" stroke="#fff2d4" stroke-width="4" stroke-linecap="round"/>
+<path d="M0 241h1200v49H0Z" fill="#102034"/>
+<path d="M640 240h560" stroke="#e7bf91" stroke-width="5" stroke-linecap="round"/>
+<g stroke="#0e2133" stroke-width="5" stroke-linejoin="round">
+<path fill="#a0c9b6" d="M775 231l-21-117q-2-12 10-12h171q10 0 12 10l22 119Z"/>
+<path fill="#19354a" d="M787 217l-18-101h164l19 101Z"/>
+<path fill="#ffe0ae" d="M769 224h248l-14 14H786Z"/>
+<path d="M709 202q-1-33-18-53m19 53q0-34 20-44" fill="none" stroke="#8cc7a4"/>
+<path fill="#89c99f" d="M706 182Q669 181 665 137Q702 138 706 182M713 184Q710 143 747 139Q747 170 713 184"/>
+<path fill="#ee926b" d="M681 191h53l-7 47h-40Z"/>
+</g>
+<g stroke-linecap="round" fill="none" stroke-width="6"><path d="M795 144l12 9-9 10m23 0h38" stroke="#98deba"/><path class="line" d="M827 182h60" stroke="#ffad78"/><path class="cursor" d="M898 182h20" stroke="#fce5bc"/></g>
+<g font-family="Verdana,Arial,sans-serif"><text x="60" y="135" font-size="78" font-weight="bold" fill="#fff1d5" letter-spacing="-3">Hey, I’m Ajith<tspan fill="#ffad78">.</tspan></text><text x="65" y="193" font-size="28" fill="#ade0c7">Curious by nature. Learning by building.</text></g></g></svg>
