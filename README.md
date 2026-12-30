@@ -10,3 +10,13 @@ Glad you’re here 👋 When I started exploring open source, I couldn’t find 
 - 📓 **[Data Engineering Path](https://github.com/ajith-h-acharya/DATA_ENGINEERING_PATH)** · My Python notebooks, from plotting data to figuring out what to do when one class barely shows up.
 
 **Have a half‑baked idea?** [Say hi](https://github.com/ajith-h-acharya/ajith-h-acharya/issues) and tell me what you’re curious about. Maybe we can build a tiny version together.
+
+---
+
+**A little snack for the road 🐍**  
+Every square is a day on GitHub. This little one likes the busy days.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ajith-h-acharya/ajith-h-acharya/snake-art/snake-dark.svg">
+  <img width="100%" alt="A little orange snake winding through my GitHub contributions" src="https://raw.githubusercontent.com/ajith-h-acharya/ajith-h-acharya/snake-art/snake.svg">
+</picture>
